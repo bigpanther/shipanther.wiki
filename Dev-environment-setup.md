@@ -1,5 +1,6 @@
 ## Recommended environment
-Linux Ubuntu 20.04
+1. Linux Ubuntu 20.04
+1. Android SDK 30
 
 ### IDE 
 Visual Studio Code
