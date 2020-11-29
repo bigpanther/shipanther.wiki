@@ -6,6 +6,10 @@
 flutter pub run flutter_launcher_icons:main
 ```
 
+## Prepare creds
+
+Download the production service files from the firebase project and put them in the `android/app/src/prod/google-services.json`
+and `ios/config/prod/GoogleService-Info.plist`
 
 ## Sign and release
 
