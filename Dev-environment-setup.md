@@ -11,8 +11,7 @@ Visual Studio Code
 1. Setup an android simulator
 
 ```bash
-flutter pub get
-flutter run
+make run
 ```
 
 
