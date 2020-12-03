@@ -24,5 +24,5 @@ storeFile=keypathAbs
 ```
 
 ```bash
-make release
+make release-dev
 ```
