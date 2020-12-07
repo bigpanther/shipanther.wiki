@@ -15,21 +15,21 @@ make run
 ```
 
 ## Windows Setup
--Install Visual Studio Code from [here](https://code.visualstudio.com/download)
--Install Github Desktop from [here](https://desktop.github.com/)
--Install Git package from [here](https://git-scm.com/download/win)
+1. Install Visual Studio Code from [here](https://code.visualstudio.com/download)
+1. Install Github Desktop from [here](https://desktop.github.com/)
+1. Install Git package from [here](https://git-scm.com/download/win)
 
 Setup SSH on Windows. 
--Generate and configure SSH key from [here](https://docs.github.com/en/free-pro-team@latest/github/authenticating-to-github/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent)
--Sometimes the bin path of git is not added to PATH. Please ensure following is added to Windows PATH
+1. Generate and configure SSH key from [here](https://docs.github.com/en/free-pro-team@latest/github/authenticating-to-github/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent)
+1. Sometimes the bin path of git is not added to PATH. Please ensure following is added to Windows PATH
 `C:\Program Files\Git\cmd`
 (Help on how to configure PATH? Please follow this [link](https://www.computerhope.com/issues/ch000549.htm))
 
 
 Running Visual Studio
--Once above configurations are done, Run Visual Studio Code. 
--Open New Terminal from Terminal menu
--In the command line window, type in `git` .It should succeed & show information. If it generates an error, that means either git is not properly install or PATH is incorrect. Try configuration steps again.
--Go to your Github Repo and copy the SSH path from the Code area under SSH menu
+1. Once above configurations are done, Run Visual Studio Code. 
+1. Open New Terminal from Terminal menu
+1. In the command line window, type in `git` .It should succeed & show information. If it generates an error, that means either git is not properly install or PATH is incorrect. Try configuration steps again.
+1. Go to your Github Repo and copy the SSH path from the Code area under SSH menu
 More info on cloning is [here](https://docs.github.com/en/free-pro-team@latest/github/using-git/which-remote-url-should-i-use)
--At this point, you can run the repo in Visual Studio
+1. At this point, you can run the repo in Visual Studio
