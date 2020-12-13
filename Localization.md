@@ -24,6 +24,12 @@ cat i18n/intl_messages.arb| awk 'NR==1{print; print "  \"@@locale\": \"en\","} N
 
 Use `git status` to see updated keys. Copy the new keys to all other locale files and translate them.
 
+Once the translations are finished, generate the files that flutter needs.
+
+```bash
+make generate-from-arb
+```
+
 Commit the newly translated file and create a pull request. The CI checks if all keys have been translated. The checks would be refined as new locales are added.
 
 
