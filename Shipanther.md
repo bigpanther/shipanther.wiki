@@ -4,4 +4,16 @@ Shipanther mobile application is designed for trucking enterprises where there i
 # screenshots. 
 
 ### HOME page
-![Home page](https://photos.google.com/share/AF1QipO1jWgXKBbgKEA6hKkptwaK-w4dXgXTaSWyxx3UmZOB1M5EXTCQagaXmPKm8Hcr1A/photo/AF1QipNwSt_ipoWI1U9IKZlrfW-VKRd-7QMtTuLfw8GY?key=c0NCOFpCUzlyN0NhdEszM2RWYkdUTzBHb3pFV2Fn)
+![home](https://photos.google.com/share/AF1QipO1jWgXKBbgKEA6hKkptwaK-w4dXgXTaSWyxx3UmZOB1M5EXTCQagaXmPKm8Hcr1A/photo/AF1QipNwSt_ipoWI1U9IKZlrfW-VKRd-7QMtTuLfw8GY?key=c0NCOFpCUzlyN0NhdEszM2RWYkdUTzBHb3pFV2Fn)
+
+### Customers
+
+### Terminals
+
+### Carriers
+
+### Containers
+
+### Orders
+
+### About
