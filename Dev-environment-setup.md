@@ -26,10 +26,12 @@ Setup SSH on Windows.
 (Help on how to configure PATH? Please follow this [link](https://www.computerhope.com/issues/ch000549.htm))
 
 
-Running Visual Studio
+Running Visual Studio on Windows
 1. Once above configurations are done, Run Visual Studio Code. 
-1. Open New Terminal from Terminal menu
-1. In the command line window, type in `git` .It should succeed & show information. If it generates an error, that means either git is not properly install or PATH is incorrect. Try configuration steps again.
-1. Go to your Github Repo and copy the SSH path from the Code area under SSH menu
-More info on cloning is [here](https://docs.github.com/en/free-pro-team@latest/github/using-git/which-remote-url-should-i-use)
-1. At this point, you can run the repo in Visual Studio
+1. Open New Terminal from Terminal menu.
+1. In the command line window, type in `git` .It should resolve and not show any errors. If it generates an error, either git is not properly installed or windows PATH has not been updated correctly. Please try the configuration steps again.
+1. Go to your Github Repo and copy the SSH path from the Code area under SSH menu.
+More info on cloning a github repo is [here](https://docs.github.com/en/free-pro-team@latest/github/using-git/which-remote-url-should-i-use)
+1. At this point, you can run the repo in Visual Studio.
+
+
