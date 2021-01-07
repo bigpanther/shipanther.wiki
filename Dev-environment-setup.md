@@ -6,7 +6,7 @@
 Visual Studio Code
 
 ### Setup
-1. Install Flutter stable
+1. Install Flutter beta
 1. Setup the IDE with flutter and dart extensions
 1. Setup an android simulator
 
