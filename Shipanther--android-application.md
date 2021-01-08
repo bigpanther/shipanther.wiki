@@ -41,15 +41,15 @@
 ***
 
 ### Add new shipment-shipment size
-![add_new_shipment_shipment_size](https://github.com/bigpanther/media/blob/main/screenshots/android-20210107/add_new_shipmant_shipment_size.jpg)
+![add_new_shipment_shipment_size](https://github.com/bigpanther/media/blob/main/screenshots/android-20210107/add_new_shipment_shipment_size.jpg)
 ***
 
 ### Add new shipment-shipment type
-![add_new_shipmant_shipment_type](https://github.com/bigpanther/media/blob/main/screenshots/android-20210107/add_new_shipmant_shipment_type.jpg)
+![add_new_shipment_shipment_type](https://github.com/bigpanther/media/blob/main/screenshots/android-20210107/add_new_shipment_shipment_type.jpg)
 ***
 
 ### Add new shipment-shipment status
-![add_new_shipment_shipment_status](https://github.com/bigpanther/media/blob/main/screenshots/android-20210107/add_new_shipmant_shipment_status.jpg)
+![add_new_shipment_shipment_status](https://github.com/bigpanther/media/blob/main/screenshots/android-20210107/add_new_shipment_shipment_status.jpg)
 ***
 
 ### Orders
