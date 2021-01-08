@@ -60,6 +60,6 @@
 ![add_new_order](https://github.com/bigpanther/media/blob/main/screenshots/android-20210107/add_new_order.jpg)
 ***
 
-### Add new order status
+### Add new order-order status
 ![add_new_order_order_status](https://github.com/bigpanther/media/blob/main/screenshots/android-20210107/add_new_order_order_status.jpg)
 ***
