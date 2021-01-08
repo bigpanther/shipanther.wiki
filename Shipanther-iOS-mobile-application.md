@@ -4,30 +4,30 @@ Shipanther mobile application is designed for trucking enterprises where there i
 # Screenshots. 
 
 ### Home tab
-![home](https://github.com/bigpanther/media/blob/main/screenshots/iOS/Home.PNG)
+![home](https://github.com/bigpanther/media/blob/main/screenshots/iOS-initial/Home.PNG)
 ***
 ### Burger menu
-![burger menu](https://github.com/bigpanther/media/blob/main/screenshots/iOS/burger_menu.PNG)
+![burger menu](https://github.com/bigpanther/media/blob/main/screenshots/iOS-initial/burger_menu.PNG)
 ***
 ### Customer & create new customer UI
-![customers](https://github.com/bigpanther/media/blob/main/screenshots/iOS/customers.PNG)
-![new customer](https://github.com/bigpanther/media/blob/main/screenshots/iOS/new_customer.png)
+![customers](https://github.com/bigpanther/media/blob/main/screenshots/iOS-initial/customers.PNG)
+![new customer](https://github.com/bigpanther/media/blob/main/screenshots/iOS-initial/new_customer.png)
 ***
 ### Terminal & adding a new terminal UI
-![terminal](https://github.com/bigpanther/media/blob/main/screenshots/iOS/Terminals.PNG)
-![add new terminal](https://github.com/bigpanther/media/blob/main/screenshots/iOS/Add_new_terminal.PNG)
+![terminal](https://github.com/bigpanther/media/blob/main/screenshots/iOS-initial/Terminals.PNG)
+![add new terminal](https://github.com/bigpanther/media/blob/main/screenshots/iOS-initial/Add_new_terminal.PNG)
 ***
 ### Carriers & adding new carrier UI
-![carrier](https://github.com/bigpanther/media/blob/main/screenshots/iOS/Carriers.PNG)
-![add new carrier](https://github.com/bigpanther/media/blob/main/screenshots/iOS/Add_new_carrier.PNG)
+![carrier](https://github.com/bigpanther/media/blob/main/screenshots/iOS-initial/Carriers.PNG)
+![add new carrier](https://github.com/bigpanther/media/blob/main/screenshots/iOS-initial/Add_new_carrier.PNG)
 ***
 ### Containers & add new container UI
-![container](https://github.com/bigpanther/media/blob/main/screenshots/iOS/Containers.PNG)
-![add new container](https://github.com/bigpanther/media/blob/main/screenshots/iOS/Add_new_Containers.PNG)
+![container](https://github.com/bigpanther/media/blob/main/screenshots/iOS-initial/Containers.PNG)
+![add new container](https://github.com/bigpanther/media/blob/main/screenshots/iOS-initial/Add_new_Containers.PNG)
 ***
 ### Orders & new orders UI
-![orders](https://github.com/bigpanther/media/blob/main/screenshots/iOS/Orders.PNG)
-![add new order](https://github.com/bigpanther/media/blob/main/screenshots/iOS/Add_new_order.PNG)
+![orders](https://github.com/bigpanther/media/blob/main/screenshots/iOS-initial/Orders.PNG)
+![add new order](https://github.com/bigpanther/media/blob/main/screenshots/iOS-initial/Add_new_order.PNG)
 ***
 ### About
-![about](https://github.com/bigpanther/media/blob/main/screenshots/iOS/about.PNG)
+![about](https://github.com/bigpanther/media/blob/main/screenshots/iOS-initial/about.PNG)
