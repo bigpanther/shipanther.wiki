@@ -1,5 +1,5 @@
 ## Recommended environment
-1. Linux Ubuntu 20.04/ Mac Os Big Sur
+1. Linux Ubuntu 20.04/ Mac Os Big Sur(required for ios app but not needed for android app)
 1. Android SDK 30 ( Usually installed with flutter setup)
 
 ### Flutter
