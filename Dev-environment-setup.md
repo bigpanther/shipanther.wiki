@@ -1,18 +1,29 @@
 ## Recommended environment
-1. Linux Ubuntu 20.04
-1. Android SDK 30
+1. Linux Ubuntu 20.04/ Mac Os Big Sur
+1. Android SDK 30 ( Usually installed with flutter setup)
+
+### Flutter
+
+Install flutter and switch to the dev channel.
+```bash
+flutter channel dev
+flutter upgrade
+```
+
+You can use the above commands with `flutter channel stable` to switch back to stable channel if you need it for something else.
 
 ### IDE 
 Visual Studio Code
 
 ### Setup
-1. Install Flutter beta
+1. Install Flutter dev
 1. Setup the IDE with flutter and dart extensions
 1. Setup an android simulator
 
 ```bash
 make run
 ```
+You can also use the visual studio code to run the app.
 
 ## Windows Setup
 1. Install Visual Studio Code from [here](https://code.visualstudio.com/download)
@@ -32,6 +43,6 @@ Running Visual Studio on Windows
 1. In the command line window, type in `git` .It should resolve and not show any errors. If it generates an error, either git is not properly installed or windows PATH has not been updated correctly. Please try the configuration steps again.
 1. Go to your Github Repo and copy the SSH path from the Code area under SSH menu.
 More info on cloning a github repo is [here](https://docs.github.com/en/free-pro-team@latest/github/using-git/which-remote-url-should-i-use)
-1. At this point, you can run the repo in Visual Studio.
+1. At this point, you can open the repo in Visual Studio.
 
 
