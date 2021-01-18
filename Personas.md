@@ -6,7 +6,7 @@ Manages all artifacts for the business. Responsible for keeping track of shipmen
 
 ## Driver
 
- Gets notified when a new shipment is assigned for pickup with the time and address for delivery. Adds a proof of delivery
+Gets notified when a new shipment is assigned for pickup with the time and address for delivery. Adds a proof of delivery. The interactions with the app should be really simple and hassle free.
 
 ## Customer
 
