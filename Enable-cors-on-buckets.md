@@ -1,0 +1,1 @@
+https://cloud.google.com/storage/docs/cross-origin#Configuring-CORS-on-a-Bucket
